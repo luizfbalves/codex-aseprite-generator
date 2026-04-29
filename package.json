@@ -1,0 +1,43 @@
+{
+  "name": "codex-aseprite-sprite-generator",
+  "version": "0.2.0",
+  "description": "Aseprite-first Codex-assisted sprite generation bridge.",
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "bin": {
+    "codex-aseprite": "bin/codex-aseprite.js"
+  },
+  "files": [
+    "bin/",
+    "bridge/job.js",
+    "bridge/pipeline-contract.js",
+    "bridge/send-command.js",
+    "bridge/server-core.js",
+    "bridge/server.js",
+    "bridge/worker.js",
+    "extension/",
+    "scripts/",
+    "codex-aseprite-bridge.aseprite-extension",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "doctor": "node bin/codex-aseprite.js doctor",
+    "pack:extension": "node scripts/pack-extension.js",
+    "prepack": "npm run pack:extension",
+    "server": "node bridge/server.js",
+    "test": "node --test",
+    "worker": "node bridge/worker.js"
+  },
+  "keywords": [
+    "aseprite",
+    "pixel-art",
+    "sprite",
+    "codex",
+    "ai"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

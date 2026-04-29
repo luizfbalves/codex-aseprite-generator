@@ -1,0 +1,21 @@
+{
+  "name": "codex-aseprite-bridge",
+  "displayName": "Codex Aseprite Bridge",
+  "description": "Local WebSocket bridge that lets Codex inspect and control selected Aseprite operations.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Local User"
+  },
+  "publisher": "local",
+  "license": "MIT",
+  "categories": [
+    "Scripts"
+  ],
+  "contributes": {
+    "scripts": [
+      {
+        "path": "./codex-aseprite-bridge.lua"
+      }
+    ]
+  }
+}
