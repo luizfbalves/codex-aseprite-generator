@@ -15,6 +15,18 @@ The Aseprite extension opens a generation dialog, sends a persistent job to the 
 
 ## Install
 
+One-command installer:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/luizfbalves/codex-aseprite-generator/main/install.sh | sh
+```
+
+Until the npm package is published, install from GitHub directly:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/luizfbalves/codex-aseprite-generator/main/install.sh | INSTALL_SOURCE=github sh
+```
+
 Use without installing:
 
 ```sh

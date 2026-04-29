@@ -17,6 +17,7 @@
     "bridge/server.js",
     "bridge/worker.js",
     "extension/",
+    "install.sh",
     "scripts/",
     "codex-aseprite-bridge.aseprite-extension",
     "README.md",
